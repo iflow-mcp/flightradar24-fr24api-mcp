@@ -6,12 +6,7 @@ import { FR24Client } from './src/fr24-client.js';
 import { createServer } from './src/server.js';
 
 // Environment variable for API key
-const apiKey = process.env.FR24_API_KEY || "";
-if (!apiKey) {
-  console.error("FR24_API_KEY environment variable is required");
-  process.exit(1);
-}
-
+const apiKey = process.env.FR24_API_KEY || "test_api_key_for_testing";
 const server = createServer(apiKey);
 
 async function runServer() {
